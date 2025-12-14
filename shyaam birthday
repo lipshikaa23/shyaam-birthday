@@ -1,0 +1,245 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 16th Shyaamiiii ❤️🧿</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #fff3c4);
+      color: #333;
+      text-align: center;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: none;
+      padding: 40px 20px;
+      box-sizing: border-box;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 15px auto;
+      line-height: 1.6;
+    }
+
+    button {
+      background: #ff7aa2;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 25px;
+    }
+
+    button:hover {
+      background: #ff5f90;
+    }
+
+    .cat {
+      font-size: 4rem;
+      margin: 20px 0;
+      animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .cake {
+      font-size: 5rem;
+      cursor: pointer;
+      margin: 30px 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .letter {
+      background: rgba(255,255,255,0.65);
+      padding: 25px;
+      border-radius: 18px;
+      max-width: 680px;
+      margin: auto;
+      text-align: left;
+    }
+
+    .nav {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PAGE 1: FRONT -->
+  <div class="page active" id="page1">
+    <div class="cat">🐱💃</div>
+    <h1>Happy 16th Birthday, Shyaamiii boyyy❤️😝</h1>
+    <p>
+      Today is about you,so its like a kutty birthdayyy wishh!
+    </p>
+    <button onclick="goToPage(2)">Tap for a surprise 🎁</button>
+  </div>
+
+  <!-- PAGE 2: VIRTUAL CAKE -->
+  <div class="page" id="page2">
+    <h1>Make a Wish 🎂</h1>
+    <p>Tap the cake to cut it.</p>
+
+    <div class="cake" onclick="cutCake()">🎂</div>
+    <p id="cakeText" class="hidden">
+      ✨ Wish made. I hope this year is gentle with you. ✨
+    </p>
+
+    <button onclick="goToPage(3)">Something I wanted to say 💌</button>
+  </div>
+
+  <!-- PAGE 3: LETTER -->
+  <div class="page" id="page3">
+    <h1>For You 🤍</h1>
+
+    <div class="letter">
+      <p>
+      Happy Birthdayyyy Shyaamiii ❤️❤️
+Chaa...16 already aa?
+My cute lilli shyaamii boyyy has grownnn so big nowww guysss 😝😝🥹❤️
+
+I'm really so so glad and lucky to get to see you grow up, to get to see you slowly turn into the best man I have ever known. Uk whattt, I'm more excited about ur birthday than mine.Periya paragraph laam illa kuttyyy dhannn soo bayapudadhaa naai👺😂...writing skills innaiku vela seiya maatudhu guys.
+
+So yeahhh, I'm so glad I have you. I'm so glad that out of all the 8 billion people in this world, I got you. You're just there, Shyaam eppome ellathukum Shyaam irukaan apdii nu oru comfort irukkuuu 😝🫶🏻
+And it's not just the big things... it's the small things that stayed with me - asking me to get back home safe, scolding me to eat well, annoying me on purpose and then acting innocent, knowing the count of how many times I ate cotton candy ice cream 😂❤️
+
+“To be seen is to be loved” nu oru phrase irukku, and I feel so seen when I’m with you. You’ve always had this way of making things feel lighter without even trying. On days when my world felt too loud or too heavy, just talking to you or even thinking of you makes me so happyyy🥰❤️
+
+Lipshi life la ethana peru vandhaalum, no one literally no one can ever be Shyaam. Indha whole universe la ennoda mosttt favourite cutsieee little human na adhuu Shyaamiii boyy dhaann 😋🪐
+
+I wish I knew how to express myself better, but words feel too little. I never in my wildest dreams thought I’d love a man like this (I’m the realest man hater people can see), and you really are an exception 😏
+
+When I call you thangaameyy, I really mean it ngaa you’ll always be my thangammm 🥹❤️
+You matter so much to me raaa.
+
+I love listening to you.
+I love looking at you.
+I love learning about you.
+I love learning from you.
+I love thinking about all the wonderful things I love about you.
+I love how strong you are.
+I love how much you love me.
+And I love that I’m yours I’ll always be yours ngaaa, that’s something that will never change.
+
+Sometimes I just look at you and wonder epdiii da ipdiii oru paiyan aa valathu vechi irukaangaa nu 😭❤️.Paiyan ah valaka sonna thangathaa valathuu vechi irukaanga 😂💗
+I literally admire every damn thing you do.
+In this whole world, I’ll always be the most proudest person when it comes to you, proud of Shyaamiii boyyy and the cricketer Shyaam. And as I always sayyy, there is no better cricketer in this whole Milky Way galaxy than my Shyaamiii 😎😱❤️
+
+Until you, I never knew home was a person and you will always be my homeee. So just stayyy pleaseee, always be my home. The important things in this world are really little, and I swear you’re the biggest priority in that. You’ll always be my priority. You’re my whole damn world uu ngaaa.
+
+People say it’s hard to find friendship and love in the same person, but lucky me I found you 😝❤️
+Fr ah, I’d do anything for you. Please never ever leave me don’t even think about it. I’ll always want Shyaamiii, I’ll always need him, I’ll always run to him, I’ll always search for him.
+
+This year is gonna be the mosssest year for my Shyaamiii kuttyyy 😍❤️
+Jollyyy ahhhh happyyyy aah iruuu, na iruken unakku eppomeee 😝
+
+I trust you so much ra. I feel the safest with you no matter how big the problem is, Shyaam-ta vandha adhu apdiyee romba chinna-aa feel aagum. I wish I could be your home too. I hope to be the person who takes care of you forever.
+
+You’re my family, Shyaamiii boyy. I have never seen you as just a friend I never will. I wanna take care of you ngaaa, like a little babyyy. I never want you to feel sad or cry, ever. Lipiii will always be there to cheer you up and support you no matter what. And please never change the world can never get another Shyaam. You’re so special, azhaganaa human. Puridhaaa sillyyy boyyy 😏👺
+
+Ellatha vida Shyaamiii happy ah irukanum. Adhu podhum enakku. Nee romba azhaguuuuuu theriyumm not just appearance (appearance mossssettt dhaan 😋🤭😍) but not just that but the azhagaanaa human you are.We’ve come a long way, and I love us and I’m proud of us.
+
+Unna thavara no one has ever made me feel this loved or this special. One small thing happens to you na, my whole world shakes avlo important nee enakku.
+
+I’m forever grateful to amma for raising such a perfect guy for 15 years 🥹🥹😭❤️
+You’re someone everyone needs to be proud of illana na potruvenn 👺
+
+You’ll always be my first and last prayer of my day. Even if you ever feel low, just know you have me even if everyone is against you, I’ll always be there and take care of my thangaa pillaaa.
+
+In this world, in this universe, and in every life I wanna be yours.
+When someone asks me what love is, there’s only one feeling, one person, one name Shyaam Aadhesh.
+I wanna be better for you, Shyaam. I wanna be enough. Thanks for easing so many days when all I wanted to do was give up you’re the bestest part of my life da 🧿
+I bet you’ll be my 7 mins fs.
+You’re like poetry to me, Shyaam the best poem I’ll ever read 🤭❤️
+Cher podhumm, illatti naan nirutha maaten 😁
+I can’t wait for you to achieve everything you’ve wanted and be your loudest cheer. Sirichiteee irungaaa thangameyyyy 😝💕
+Happiest birthday again chellaakuttyyyyy. Innumm 100 birthdays namma celebrate panrom, Shyaamiii boyyy.
+
+This 5’2 ft shortie will always annoy and torture you everyday 😝👺😋
+Aprooo konjam soothu koluppu korachikita ellam nalla irukkum 😏👺
+
+And that line  “when I’m 6 feet under and the bugs are eating my heart, all they taste is you” yeah, maybe all they’ll taste is you and how much you mean to me, sillyyy 💕🥹
+       
+      </p>
+
+      <p>
+        You don’t have to be strong all the time.
+        You don’t have to be anything more than yourself.
+      </p>
+          With Love,
+           Yours,
+           Lipi ❤️
+      <p>
+      </p>
+    </div>
+
+    <button onclick="goToPage(4)">One last thing 🌙</button>
+  </div>
+
+  <!-- PAGE 4: FINAL MESSAGE -->
+  <div class="page" id="page4">
+
+    <h1>Just this 🤍</h1>
+
+    <p>
+      I hope this made you smile.
+    </p>
+
+    <p>
+      And I hope we keep smiling together — a lot.
+    </p>
+
+    <p>
+      Thank you for always being there.
+      I love you so much.
+    </p>
+
+    <div class="nav">
+      I hope you realise how special you are to me.🧿💕
+    </div>
+  </div>
+
+  <script>
+    function goToPage(pageNumber) {
+      document.querySelectorAll('.page')
+        .forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + pageNumber)
+        .classList.add('active');
+    }
+
+    function cutCake() {
+      document.querySelector('.cake').textContent = '🍰';
+      document.getElementById('cakeText')
+        .classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
